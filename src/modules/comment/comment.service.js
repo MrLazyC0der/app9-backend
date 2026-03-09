@@ -3,7 +3,7 @@ import { PostModel } from "../../DB/models/post.model.js";
 import { UserModel } from "../../DB/models/user.model.js";
 import { Op } from "sequelize";
 
-// 1. Create bulk comments
+// 1 : bulk 
 export const comments = async (req, res) => {
     const { comments: commentsData } = req.body;
     try {
@@ -14,7 +14,7 @@ export const comments = async (req, res) => {
     }
 };
 
-// 2. Update comment by ID (owner only)
+// 2. update 
 export const commentsUpdate = async (req, res) => {
     const { commentId } = req.params;
     const { userId, content } = req.body;
@@ -32,7 +32,7 @@ export const commentsUpdate = async (req, res) => {
     }
 };
 
-// 3. Find or create comment
+// 3 : finde or create 
 export const commentsCreate = async (req, res) => {
     const { postId, userId, content } = req.body;
     try {
@@ -46,7 +46,7 @@ export const commentsCreate = async (req, res) => {
     }
 };
 
-// 4. Search comments by word
+// 4. search 
 export const commentsSearch = async (req, res) => {
     const { word } = req.query;
     try {
@@ -63,7 +63,7 @@ export const commentsSearch = async (req, res) => {
     }
 };
 
-// 5. Get 3 most recent comments for a post
+// 5. get recent 
 export const commentsRecent = async (req, res) => {
     const { postId } = req.params;
     try {
@@ -79,7 +79,7 @@ export const commentsRecent = async (req, res) => {
     }
 };
 
-// 6. Get comment by PK with User and Post info
+// 6. get comment by pk
 export const commentsUser = async (req, res) => {
     const { id } = req.params;
     try {

@@ -1,7 +1,7 @@
 import { PostModel } from "../../DB/models/post.model.js";
 import { UserModel } from "../../DB/models/user.model.js";
 import { CommentModel } from "../../DB/models/comment.model.js";
-import { sequelize } from "../../DB/connection.js"; // adjust path as needed
+import { sequelize } from "../../DB/connection.js";
 
 export const createPost = async (req, res) => {
     try {
